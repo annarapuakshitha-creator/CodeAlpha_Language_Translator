@@ -37,10 +37,7 @@ CodeAlpha_Language_Translator
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── screenshots
-│   ├── screenshot1.png
-│   └── screenshot2.png
-│
+├── screenshot.png
 └── .gitignore
 ```
 
@@ -63,7 +60,7 @@ CodeAlpha_Language_Translator
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/CodeAlpha_Language_Translator.git
+git clone https://github.com/annarapuakshitha-creator/CodeAlpha_Language_Translator.git
 ```
 
 ### Install Dependencies
@@ -77,18 +74,6 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
-
----
-
-## 📸 Screenshots
-
-### Home Page
-Add your project screenshot here.
-
-### Translation Output
-Add your translation output screenshot here.
-
----
 
 ## 🎯 Internship Task
 
